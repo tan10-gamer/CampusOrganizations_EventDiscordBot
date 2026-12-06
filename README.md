@@ -15,7 +15,7 @@ This project consists of:
 - Register a member using their Discord ID and display name.
 - Sign up for an event or cancel a signup.
 - Prevent duplicate member account and event registration.
-- Restrict event managment and attendee lists to the Officer role.
+- Restrict event management and attendee lists to the Officer role.
 - Automatically delete associated signups when an event is deleted.
 - Publish saved events to Discord Scheduled Events.
 - Display messages for missing records, invalid input, and API connection errors.
@@ -26,7 +26,7 @@ This project consists of:
 
 py -m pip install -r requirements.txt
 
-2. Create a Discord bot and install it in a test server with 'bot' and 'application.commands'
+2. Create a Discord bot and install it in a test server with 'bot' and 'applications.commands'
 
 3. Copy '.env.example' to '.env' and fill in your own settings:
 
@@ -52,9 +52,10 @@ API Documentation: http://127.0.0.1:8000/docs
 ## Commands
 
 Members:
-/registers,
-/events,
-/signup,
+/register
+/event
+/events
+/signup
 /cancel-signup
 
 Officers:

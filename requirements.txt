@@ -2,6 +2,7 @@ fastapi
 uvicorn
 sqlalchemy
 pydantic>=2,<3
+discord.py>=2,<3
 httpx
 python-dotenv
 tzdata
