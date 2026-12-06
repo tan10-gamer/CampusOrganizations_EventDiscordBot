@@ -52,15 +52,15 @@ API Documentation: http://127.0.0.1:8000/docs
 ## Commands
 
 Members:
-/registers
-/events
-/signup
+/registers,
+/events,
+/signup,
 /cancel-signup
 
 Officers:
-/create-event
-/edit-event
-/delete-event
-/attendees
+/create-event,
+/edit-event,
+/delete-event,
+/attendees,
 /publish-event
 
