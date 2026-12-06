@@ -52,10 +52,10 @@ API Documentation: http://127.0.0.1:8000/docs
 ## Commands
 
 Members:
-/register
-/event
-/events
-/signup
+/register,
+/event,
+/events,
+/signup,
 /cancel-signup
 
 Officers:
